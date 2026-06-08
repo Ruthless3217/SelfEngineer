@@ -1,0 +1,227 @@
+[
+  {
+    "id": "proj-cli-app",
+    "title": "CLI Task Manager",
+    "description": "Build a full-featured command-line task manager with categories, priorities, due dates, and persistent storage. Demonstrates fundamental programming, data structures, and file I/O.",
+    "level": 1,
+    "levelName": "CLI Application",
+    "requiredTopics": ["cs-fundamentals", "programming-python"],
+    "milestones": [
+      { "id": "m1-1", "title": "Project Setup", "description": "Initialize project structure with proper directory layout, README, and requirements.txt.", "completed": false },
+      { "id": "m1-2", "title": "Core Data Model", "description": "Design the Task class with title, description, priority, category, due date, and status fields.", "completed": false },
+      { "id": "m1-3", "title": "CRUD Operations", "description": "Implement create, read, update, and delete operations for tasks.", "completed": false },
+      { "id": "m1-4", "title": "Persistent Storage", "description": "Save and load tasks from a JSON file with proper error handling.", "completed": false },
+      { "id": "m1-5", "title": "CLI Interface", "description": "Build an interactive CLI with argument parsing, help text, and colored output.", "completed": false },
+      { "id": "m1-6", "title": "Search & Filter", "description": "Add filtering by category, priority, and status. Add text search across tasks.", "completed": false }
+    ],
+    "evaluationCriteria": [
+      "Code organization and modular design",
+      "Proper error handling for all edge cases",
+      "Clean CLI interface with helpful messages",
+      "Persistent storage works across sessions",
+      "Code follows PEP 8 and is well-documented"
+    ],
+    "estimatedHours": 10,
+    "tags": ["beginner", "python", "cli"]
+  },
+  {
+    "id": "proj-backend-api",
+    "title": "RESTful Blog API",
+    "description": "Build a RESTful API for a blogging platform with posts, comments, users, and tags. Implements proper REST conventions, validation, and error handling.",
+    "level": 2,
+    "levelName": "Backend API",
+    "requiredTopics": ["programming-python", "apis-rest", "oop"],
+    "milestones": [
+      { "id": "m2-1", "title": "API Design", "description": "Design RESTful endpoints, request/response schemas, and status codes for all resources.", "completed": false },
+      { "id": "m2-2", "title": "Server Setup", "description": "Set up Express/Flask server with middleware: CORS, logging, error handling.", "completed": false },
+      { "id": "m2-3", "title": "Post CRUD", "description": "Implement full CRUD for blog posts with validation and pagination.", "completed": false },
+      { "id": "m2-4", "title": "Comments & Tags", "description": "Add comment system and tag/category support with relationships.", "completed": false },
+      { "id": "m2-5", "title": "Search & Filtering", "description": "Implement search, filtering by tag/author, and sorting.", "completed": false },
+      { "id": "m2-6", "title": "API Documentation", "description": "Create OpenAPI/Swagger documentation for all endpoints.", "completed": false }
+    ],
+    "evaluationCriteria": [
+      "RESTful conventions followed consistently",
+      "Proper HTTP status codes and error responses",
+      "Input validation on all endpoints",
+      "Pagination implemented correctly",
+      "API documentation is complete and accurate"
+    ],
+    "estimatedHours": 15,
+    "tags": ["intermediate", "api", "backend"]
+  },
+  {
+    "id": "proj-database-integration",
+    "title": "E-Commerce Data Layer",
+    "description": "Extend the blog API with a proper database layer. Design schemas for an e-commerce system with products, orders, users, and inventory. SQL + NoSQL.",
+    "level": 3,
+    "levelName": "Database Integration",
+    "requiredTopics": ["databases", "apis-rest"],
+    "milestones": [
+      { "id": "m3-1", "title": "Schema Design", "description": "Design normalized SQL schema for products, orders, users, and inventory with proper relationships.", "completed": false },
+      { "id": "m3-2", "title": "Database Setup", "description": "Set up PostgreSQL/SQLite with migrations and seed data.", "completed": false },
+      { "id": "m3-3", "title": "Data Access Layer", "description": "Build a clean data access layer with parameterized queries and connection pooling.", "completed": false },
+      { "id": "m3-4", "title": "Complex Queries", "description": "Implement reporting queries: sales by period, popular products, user analytics.", "completed": false },
+      { "id": "m3-5", "title": "Transactions", "description": "Implement order placement with proper transactions ensuring inventory consistency.", "completed": false },
+      { "id": "m3-6", "title": "Caching Layer", "description": "Add Redis caching for frequently accessed data with cache invalidation.", "completed": false }
+    ],
+    "evaluationCriteria": [
+      "Schema is properly normalized (3NF)",
+      "Queries are optimized with proper indexes",
+      "Transactions maintain data consistency",
+      "Connection management is robust",
+      "Migrations and seed data work reliably"
+    ],
+    "estimatedHours": 20,
+    "tags": ["intermediate", "database", "sql"]
+  },
+  {
+    "id": "proj-auth-system",
+    "title": "Authentication & Authorization System",
+    "description": "Build a complete auth system with registration, login, JWT tokens, refresh tokens, RBAC, and OAuth2 integration.",
+    "level": 4,
+    "levelName": "Authentication",
+    "requiredTopics": ["auth-security", "databases", "apis-rest"],
+    "milestones": [
+      { "id": "m4-1", "title": "User Registration", "description": "Implement user registration with password hashing (bcrypt), email validation, and duplicate checking.", "completed": false },
+      { "id": "m4-2", "title": "Login & JWT", "description": "Build login endpoint that returns JWT access and refresh tokens with proper expiration.", "completed": false },
+      { "id": "m4-3", "title": "Token Management", "description": "Implement refresh token rotation, token revocation, and secure token storage.", "completed": false },
+      { "id": "m4-4", "title": "RBAC System", "description": "Design and implement role-based access control with admin, editor, and viewer roles.", "completed": false },
+      { "id": "m4-5", "title": "OAuth2 Integration", "description": "Add social login with Google OAuth2 flow.", "completed": false },
+      { "id": "m4-6", "title": "Security Hardening", "description": "Add rate limiting, CSRF protection, secure headers, and audit logging.", "completed": false }
+    ],
+    "evaluationCriteria": [
+      "Passwords are properly hashed and never stored in plain text",
+      "JWT implementation follows security best practices",
+      "RBAC correctly restricts access at all endpoints",
+      "Refresh token rotation prevents token reuse",
+      "Security headers and rate limiting are properly configured"
+    ],
+    "estimatedHours": 20,
+    "tags": ["intermediate", "security", "auth"]
+  },
+  {
+    "id": "proj-dockerize",
+    "title": "Containerized Microservices",
+    "description": "Containerize the application into microservices. Create Dockerfiles, Docker Compose orchestration, and implement inter-service communication.",
+    "level": 5,
+    "levelName": "Dockerization",
+    "requiredTopics": ["docker", "apis-rest", "databases"],
+    "milestones": [
+      { "id": "m5-1", "title": "Dockerfile Creation", "description": "Write optimized multi-stage Dockerfiles for each service with proper layering.", "completed": false },
+      { "id": "m5-2", "title": "Service Decomposition", "description": "Split the monolith into user-service, product-service, and order-service.", "completed": false },
+      { "id": "m5-3", "title": "Docker Compose", "description": "Create docker-compose.yml orchestrating all services, database, and Redis.", "completed": false },
+      { "id": "m5-4", "title": "Service Communication", "description": "Implement inter-service HTTP communication with service discovery.", "completed": false },
+      { "id": "m5-5", "title": "Health Checks", "description": "Add health check endpoints and Docker health checks for all services.", "completed": false },
+      { "id": "m5-6", "title": "Development Workflow", "description": "Set up hot-reload, volume mounts, and debug configuration for local development.", "completed": false }
+    ],
+    "evaluationCriteria": [
+      "Docker images are optimized (small size, proper layering)",
+      "Services start reliably with proper dependency ordering",
+      "Inter-service communication is resilient with retries",
+      "Health checks work correctly",
+      "docker-compose up starts the entire system cleanly"
+    ],
+    "estimatedHours": 15,
+    "tags": ["intermediate", "docker", "microservices"]
+  },
+  {
+    "id": "proj-cloud-deploy",
+    "title": "Cloud-Native Deployment",
+    "description": "Deploy the containerized application to a cloud platform with Kubernetes, CI/CD pipelines, and infrastructure as code.",
+    "level": 6,
+    "levelName": "Cloud Deployment",
+    "requiredTopics": ["kubernetes", "cloud-platforms", "ci-cd"],
+    "milestones": [
+      { "id": "m6-1", "title": "K8s Manifests", "description": "Create Kubernetes deployment, service, ingress, configmap, and secret manifests.", "completed": false },
+      { "id": "m6-2", "title": "Helm Chart", "description": "Package the application as a Helm chart with configurable values.", "completed": false },
+      { "id": "m6-3", "title": "CI/CD Pipeline", "description": "Build GitHub Actions pipeline: test → build → push image → deploy to K8s.", "completed": false },
+      { "id": "m6-4", "title": "Cloud Infrastructure", "description": "Provision cloud resources (managed K8s, database, storage) with Terraform.", "completed": false },
+      { "id": "m6-5", "title": "Deployment Strategy", "description": "Implement rolling updates with rollback capability and canary releases.", "completed": false },
+      { "id": "m6-6", "title": "DNS & TLS", "description": "Configure custom domain, TLS certificates, and ingress routing.", "completed": false }
+    ],
+    "evaluationCriteria": [
+      "Application deploys reliably to Kubernetes",
+      "CI/CD pipeline runs on every push with proper gates",
+      "Infrastructure is fully defined as code",
+      "Rolling updates work with zero downtime",
+      "TLS and DNS are properly configured"
+    ],
+    "estimatedHours": 25,
+    "tags": ["advanced", "cloud", "kubernetes", "cicd"]
+  },
+  {
+    "id": "proj-monitoring",
+    "title": "Observability Platform",
+    "description": "Build a comprehensive monitoring and observability stack: metrics, logging, tracing, dashboards, and alerting for the deployed application.",
+    "level": 7,
+    "levelName": "Monitoring",
+    "requiredTopics": ["monitoring-observability", "docker", "cloud-platforms"],
+    "milestones": [
+      { "id": "m7-1", "title": "Application Metrics", "description": "Instrument the application with custom metrics: request latency, error rates, business metrics.", "completed": false },
+      { "id": "m7-2", "title": "Prometheus Setup", "description": "Deploy Prometheus and configure scraping for all services.", "completed": false },
+      { "id": "m7-3", "title": "Grafana Dashboards", "description": "Create Grafana dashboards: overview, per-service, database, and infrastructure.", "completed": false },
+      { "id": "m7-4", "title": "Structured Logging", "description": "Implement structured JSON logging with correlation IDs across services.", "completed": false },
+      { "id": "m7-5", "title": "Distributed Tracing", "description": "Add OpenTelemetry tracing across all service boundaries.", "completed": false },
+      { "id": "m7-6", "title": "Alerting & SLOs", "description": "Define SLOs, configure Alertmanager, and set up PagerDuty/Slack notifications.", "completed": false }
+    ],
+    "evaluationCriteria": [
+      "Metrics cover the RED method (Rate, Errors, Duration)",
+      "Dashboards provide actionable insights",
+      "Logs are structured and searchable",
+      "Traces follow requests across service boundaries",
+      "Alerts fire on real issues with minimal noise"
+    ],
+    "estimatedHours": 20,
+    "tags": ["advanced", "monitoring", "sre"]
+  },
+  {
+    "id": "proj-scaling",
+    "title": "Scalable Architecture",
+    "description": "Scale the application: add load balancing, caching layers, message queues, read replicas, and implement auto-scaling.",
+    "level": 8,
+    "levelName": "Scaling",
+    "requiredTopics": ["system-design", "kubernetes", "databases"],
+    "milestones": [
+      { "id": "m8-1", "title": "Load Testing", "description": "Set up load testing with k6/Locust. Establish baseline performance metrics.", "completed": false },
+      { "id": "m8-2", "title": "Caching Strategy", "description": "Implement multi-level caching: application cache, Redis, CDN for static assets.", "completed": false },
+      { "id": "m8-3", "title": "Message Queue", "description": "Add RabbitMQ/Redis Streams for async processing: emails, analytics, notifications.", "completed": false },
+      { "id": "m8-4", "title": "Database Scaling", "description": "Implement read replicas, connection pooling, and query optimization.", "completed": false },
+      { "id": "m8-5", "title": "Auto-Scaling", "description": "Configure HPA in Kubernetes with CPU/memory and custom metric triggers.", "completed": false },
+      { "id": "m8-6", "title": "Performance Optimization", "description": "Optimize: N+1 queries, response compression, connection reuse, batch operations.", "completed": false }
+    ],
+    "evaluationCriteria": [
+      "System handles 10x baseline load gracefully",
+      "Cache hit rates are above 80% for cacheable content",
+      "Async operations don't block request handling",
+      "Auto-scaling responds to load within 2 minutes",
+      "P99 latency remains under acceptable thresholds"
+    ],
+    "estimatedHours": 25,
+    "tags": ["advanced", "scaling", "performance"]
+  },
+  {
+    "id": "proj-production-ai",
+    "title": "Production AI System",
+    "description": "Build a production-ready AI-powered application: RAG pipeline, AI agents, model serving, guardrails, monitoring, and evaluation. The capstone of the AI track.",
+    "level": 9,
+    "levelName": "Production Hardening",
+    "requiredTopics": ["rag", "ai-agents", "production-ai", "monitoring-observability"],
+    "milestones": [
+      { "id": "m9-1", "title": "RAG Pipeline", "description": "Build a document ingestion and retrieval pipeline with chunking, embedding, and vector storage.", "completed": false },
+      { "id": "m9-2", "title": "AI Agent", "description": "Implement a ReAct agent with tool use that queries the RAG pipeline and external APIs.", "completed": false },
+      { "id": "m9-3", "title": "Model Serving", "description": "Deploy model serving with FastAPI, versioning, health checks, and batched inference.", "completed": false },
+      { "id": "m9-4", "title": "Guardrails & Safety", "description": "Implement input validation, output filtering, PII detection, and content safety.", "completed": false },
+      { "id": "m9-5", "title": "AI Monitoring", "description": "Monitor model quality, drift detection, latency, cost, and user feedback.", "completed": false },
+      { "id": "m9-6", "title": "Evaluation Framework", "description": "Build automated evaluation: retrieval quality, generation faithfulness, agent task completion.", "completed": false }
+    ],
+    "evaluationCriteria": [
+      "RAG pipeline retrieves relevant documents with high precision",
+      "Agent completes tasks reliably with proper tool use",
+      "Guardrails prevent harmful or incorrect outputs",
+      "Monitoring captures quality metrics and alerts on degradation",
+      "System handles failures gracefully with proper fallbacks"
+    ],
+    "estimatedHours": 40,
+    "tags": ["advanced", "ai", "production", "capstone"]
+  }
+]

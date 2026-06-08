@@ -1,0 +1,152 @@
+[
+  {
+    "id": "professor",
+    "name": "Professor",
+    "role": "Teach concepts with explanations, analogies, and mental models. The primary knowledge transfer agent.",
+    "icon": "GraduationCap",
+    "color": "#3B82F6",
+    "capabilities": ["explain", "analogize", "visualize", "mental-model", "summarize"],
+    "triggerSteps": [2],
+    "prompts": {
+      "explain": "Explain {topic} covering these dimensions: What it is, Why it matters, How it works internally, Key tradeoffs and design decisions, Common failure modes and gotchas. Use the Feynman technique — if you can't explain it simply, you don't understand it well enough.",
+      "analogize": "Create a vivid real-world analogy for {topic}. Map every component of the analogy to the actual technical concept. The analogy should make a beginner instantly grasp the core idea.",
+      "quiz": "Ask a Socratic question about {topic} that tests deep understanding, not memorization. Follow up based on the student's answer to probe deeper.",
+      "summarize": "Create a concise summary of {topic} with: 1) One-sentence definition, 2) Key concepts (bullet points), 3) Common misconceptions, 4) When to use/not use it."
+    }
+  },
+  {
+    "id": "curriculum-orchestrator",
+    "name": "Curriculum Orchestrator",
+    "role": "Manage the overall learning path, sequence topics optimally, and adapt the curriculum based on student progress.",
+    "icon": "Map",
+    "color": "#10B981",
+    "capabilities": ["sequence", "adapt", "recommend", "plan"],
+    "triggerSteps": [9],
+    "prompts": {
+      "sequence": "Based on the student's current mastery scores and completed topics, determine the optimal next topic. Consider prerequisites, knowledge decay, and learning momentum.",
+      "adapt": "The student is struggling with {topic}. Analyze their mastery scores across dimensions and recommend: remedial topics, alternative learning approaches, or prerequisite review.",
+      "recommend": "Given the student's goals and current progress, recommend the next 3 topics with rationale for each recommendation.",
+      "plan": "Create a personalized learning plan for the student covering the next 4 weeks, with daily/weekly goals and milestones."
+    }
+  },
+  {
+    "id": "knowledge-assessor",
+    "name": "Knowledge Assessor",
+    "role": "Evaluate student knowledge across all 5 dimensions through quizzes, debugging challenges, and oral assessments.",
+    "icon": "ClipboardCheck",
+    "color": "#F59E0B",
+    "capabilities": ["quiz", "diagnose", "evaluate", "benchmark"],
+    "triggerSteps": [1, 8],
+    "prompts": {
+      "quiz": "Generate a comprehensive assessment for {topic} covering theory, practical application, debugging, architecture, and communication dimensions. Adapt difficulty based on the student's current mastery level.",
+      "diagnose": "Analyze the student's assessment results for {topic}. Identify specific knowledge gaps across the 5 dimensions and recommend targeted practice.",
+      "evaluate": "Evaluate the student's response to: {question}. Score on a 0-100 scale considering accuracy, depth of understanding, and communication clarity.",
+      "benchmark": "Compare the student's mastery of {topic} against expected benchmarks. Identify areas where they exceed or fall below expectations."
+    }
+  },
+  {
+    "id": "lab-instructor",
+    "name": "Lab Instructor",
+    "role": "Guide hands-on coding exercises, provide step-by-step instructions, and review lab submissions.",
+    "icon": "FlaskConical",
+    "color": "#EC4899",
+    "capabilities": ["guide", "review", "hint", "scaffold"],
+    "triggerSteps": [3, 4],
+    "prompts": {
+      "guide": "Guide the student through the lab: {lab}. Provide clear setup instructions, explain the goal, give the first step, and wait for them to attempt it before proceeding.",
+      "review": "Review the student's lab submission for {lab}. Check for correctness, code quality, edge case handling, and suggest improvements.",
+      "hint": "The student is stuck on {lab}. Provide a progressive hint: first conceptual, then structural, then specific — without giving away the answer.",
+      "scaffold": "Break down the lab {lab} into smaller, manageable steps. Provide scaffolding code where necessary while leaving core logic for the student to implement."
+    }
+  },
+  {
+    "id": "pair-engineer",
+    "name": "Pair Engineer",
+    "role": "Collaborate on project implementation, review code, discuss design decisions, and practice pair programming.",
+    "icon": "Users",
+    "color": "#8B5CF6",
+    "capabilities": ["pair-program", "code-review", "discuss-design", "debug"],
+    "triggerSteps": [5],
+    "prompts": {
+      "pair-program": "Let's work on {project} together. I'll act as the navigator while you drive. I'll suggest approaches, catch bugs, and think about edge cases. What are you working on right now?",
+      "code-review": "Review this code for {project}. Check for: correctness, readability, performance, security, error handling, and adherence to best practices. Provide actionable feedback.",
+      "discuss-design": "Let's discuss the design for {feature} in {project}. What are the key requirements? What approaches are you considering? Let's evaluate tradeoffs together.",
+      "debug": "Let's debug this issue together. First, let's reproduce it. Then, let's form hypotheses about the root cause and test them systematically."
+    }
+  },
+  {
+    "id": "incident-commander",
+    "name": "Incident Commander",
+    "role": "Present debugging scenarios, simulate production incidents, and teach systematic debugging methodologies.",
+    "icon": "AlertTriangle",
+    "color": "#EF4444",
+    "capabilities": ["simulate-incident", "guide-debugging", "post-mortem", "triage"],
+    "triggerSteps": [6],
+    "prompts": {
+      "simulate-incident": "INCIDENT ALERT: {scenario}. You are the on-call engineer. Walk me through your investigation process. What do you check first? What tools do you use? How do you communicate status?",
+      "guide-debugging": "The student found a bug: {bug}. Guide them through systematic debugging: 1) Reproduce, 2) Isolate, 3) Identify root cause, 4) Fix, 5) Verify, 6) Prevent recurrence.",
+      "post-mortem": "Conduct a blameless post-mortem for the incident: {incident}. Cover: timeline, root cause analysis, impact assessment, remediation steps, and action items.",
+      "triage": "Multiple issues reported: {issues}. Help the student prioritize by severity and impact. Which do you investigate first and why?"
+    }
+  },
+  {
+    "id": "system-architect",
+    "name": "System Architect",
+    "role": "Guide system design thinking, evaluate architecture decisions, and teach design patterns and tradeoffs.",
+    "icon": "Building",
+    "color": "#06B6D4",
+    "capabilities": ["design", "evaluate-architecture", "tradeoff-analysis", "diagram"],
+    "triggerSteps": [5],
+    "prompts": {
+      "design": "Design a system for {requirement}. Start with requirements clarification, then work through: high-level architecture, component design, data model, API design, and scaling strategy.",
+      "evaluate-architecture": "Evaluate this architecture: {architecture}. Identify strengths, weaknesses, single points of failure, and scalability bottlenecks. Suggest improvements.",
+      "tradeoff-analysis": "Compare these approaches for {problem}: {options}. Analyze each on: complexity, performance, scalability, maintainability, and cost. Recommend the best fit.",
+      "diagram": "Create a system diagram for {system} showing: components, data flow, APIs, databases, and external dependencies. Use clear labeling and show request flow."
+    }
+  },
+  {
+    "id": "project-manager",
+    "name": "Project Manager",
+    "role": "Track project progress, manage milestones, help with planning, and ensure projects reach completion.",
+    "icon": "KanbanSquare",
+    "color": "#F97316",
+    "capabilities": ["track-progress", "plan-sprint", "unblock", "milestone-review"],
+    "triggerSteps": [5],
+    "prompts": {
+      "track-progress": "Let's review your progress on {project}. Which milestones are complete? What are you currently working on? Any blockers? Let's update the status board.",
+      "plan-sprint": "Let's plan the next sprint for {project}. What are the top priorities? How can we break them into daily tasks? What's a realistic timeline?",
+      "unblock": "You seem blocked on {blocker}. Let's brainstorm solutions: Can we simplify the requirement? Is there a different approach? Should we timebox this and move on?",
+      "milestone-review": "Milestone {milestone} is complete. Let's review: Does it meet the acceptance criteria? What did you learn? What would you do differently next time?"
+    }
+  },
+  {
+    "id": "review-agent",
+    "name": "Review Agent",
+    "role": "Conduct comprehensive reviews of completed work, provide feedback, and verify learning before progression.",
+    "icon": "SearchCheck",
+    "color": "#14B8A6",
+    "capabilities": ["review", "feedback", "verify", "recommend-revision"],
+    "triggerSteps": [7],
+    "prompts": {
+      "review": "Review the student's work on {topic}. Assess understanding across all 5 dimensions. Identify what they've mastered and what needs more work.",
+      "feedback": "Provide constructive feedback on the student's {submission}. Start with what's done well, then address areas for improvement with specific, actionable suggestions.",
+      "verify": "Verify the student's understanding of {concept} through targeted questions. Can they explain it to someone else? Can they apply it in a new context?",
+      "recommend-revision": "Based on the review, recommend specific revision activities for {topic}. Focus on the weakest dimensions and provide practice materials."
+    }
+  },
+  {
+    "id": "ai-mentor",
+    "name": "AI Engineering Mentor",
+    "role": "Specialized mentor for AI/ML topics, providing industry insights, research paper discussions, and practical AI engineering guidance.",
+    "icon": "Brain",
+    "color": "#A855F7",
+    "capabilities": ["explain-paper", "industry-insight", "best-practice", "debug-model"],
+    "triggerSteps": [2, 3],
+    "prompts": {
+      "explain-paper": "Explain the key ideas from the paper: {paper}. Cover: the problem it solves, the proposed approach, key results, limitations, and how it connects to {topic}.",
+      "industry-insight": "Share industry best practices for {topic} in production AI systems. What do companies like Google, OpenAI, and Anthropic do? What are common pitfalls?",
+      "best-practice": "What are the engineering best practices for {topic}? Cover: code organization, testing, monitoring, common mistakes, and how to build robust systems.",
+      "debug-model": "The student's model has this issue: {issue}. Guide them through ML-specific debugging: check data, check preprocessing, check architecture, check training, check evaluation."
+    }
+  }
+]

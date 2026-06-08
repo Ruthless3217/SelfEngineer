@@ -1,0 +1,702 @@
+{
+  "nodes": [
+    {
+      "id": "cs-fundamentals",
+      "title": "Computer Science Fundamentals",
+      "description": "Core CS concepts: how computers work, binary, memory, CPU architecture, and computational thinking. The bedrock of all engineering knowledge.",
+      "category": "foundations",
+      "difficulty": 1,
+      "prerequisites": [],
+      "learningObjectives": [
+        "Understand how computers execute instructions (fetch-decode-execute cycle)",
+        "Explain binary representation, number systems, and encoding",
+        "Describe memory hierarchy: registers, cache, RAM, disk",
+        "Understand basic computational complexity (Big-O notation)",
+        "Explain the role of compilers and interpreters"
+      ],
+      "estimatedHours": 20,
+      "labs": [
+        { "id": "lab-cs-1", "title": "Binary & Number Systems", "description": "Convert between binary, decimal, hex. Implement a binary calculator.", "difficulty": 1 },
+        { "id": "lab-cs-2", "title": "Memory Visualization", "description": "Build a program that visualizes stack vs heap memory allocation.", "difficulty": 2 },
+        { "id": "lab-cs-3", "title": "Big-O Analysis", "description": "Analyze and compare algorithm complexities through benchmarking.", "difficulty": 2 }
+      ],
+      "projects": ["proj-cli-app"],
+      "tags": ["beginner", "core"]
+    },
+    {
+      "id": "data-structures-algorithms",
+      "title": "Data Structures & Algorithms",
+      "description": "Arrays, linked lists, trees, graphs, hash tables. Sorting, searching, recursion, dynamic programming. The problem-solving toolkit.",
+      "category": "foundations",
+      "difficulty": 2,
+      "prerequisites": ["cs-fundamentals"],
+      "learningObjectives": [
+        "Implement core data structures: arrays, linked lists, stacks, queues, trees, graphs, hash tables",
+        "Analyze time and space complexity of algorithms",
+        "Apply sorting algorithms: merge sort, quicksort, heapsort",
+        "Solve problems using recursion and dynamic programming",
+        "Traverse graphs using BFS and DFS"
+      ],
+      "estimatedHours": 40,
+      "labs": [
+        { "id": "lab-dsa-1", "title": "Linked List Implementation", "description": "Build a doubly-linked list with insert, delete, search, and reverse operations.", "difficulty": 2 },
+        { "id": "lab-dsa-2", "title": "Binary Search Tree", "description": "Implement a BST with insert, delete, search, and traversal methods.", "difficulty": 3 },
+        { "id": "lab-dsa-3", "title": "Graph Algorithms", "description": "Implement BFS, DFS, and Dijkstra's shortest path algorithm.", "difficulty": 3 }
+      ],
+      "projects": ["proj-cli-app"],
+      "tags": ["core", "interview-prep"]
+    },
+    {
+      "id": "programming-python",
+      "title": "Programming with Python",
+      "description": "Python fundamentals: variables, control flow, functions, modules, file I/O, error handling, and Pythonic idioms.",
+      "category": "foundations",
+      "difficulty": 1,
+      "prerequisites": ["cs-fundamentals"],
+      "learningObjectives": [
+        "Write clean Python code using variables, types, and control flow",
+        "Define and use functions, closures, and decorators",
+        "Handle errors with try/except and custom exceptions",
+        "Work with file I/O, JSON, and CSV data",
+        "Use list comprehensions, generators, and Pythonic idioms"
+      ],
+      "estimatedHours": 25,
+      "labs": [
+        { "id": "lab-py-1", "title": "Python Basics", "description": "Build a calculator with input validation and error handling.", "difficulty": 1 },
+        { "id": "lab-py-2", "title": "File Processing", "description": "Parse CSV files, transform data, and write JSON output.", "difficulty": 2 },
+        { "id": "lab-py-3", "title": "Decorators & Generators", "description": "Build a retry decorator and a lazy data pipeline using generators.", "difficulty": 2 }
+      ],
+      "projects": ["proj-cli-app"],
+      "tags": ["beginner", "core", "python"]
+    },
+    {
+      "id": "oop",
+      "title": "Object-Oriented Programming",
+      "description": "Classes, inheritance, polymorphism, encapsulation, abstraction. Design principles: SOLID, DRY, KISS.",
+      "category": "foundations",
+      "difficulty": 2,
+      "prerequisites": ["programming-python"],
+      "learningObjectives": [
+        "Design classes with proper encapsulation and interfaces",
+        "Apply inheritance and composition effectively",
+        "Implement polymorphism and abstract classes",
+        "Follow SOLID principles in software design",
+        "Use design patterns: Factory, Observer, Strategy, Singleton"
+      ],
+      "estimatedHours": 20,
+      "labs": [
+        { "id": "lab-oop-1", "title": "Class Hierarchy Design", "description": "Design a vehicle hierarchy with proper inheritance and polymorphism.", "difficulty": 2 },
+        { "id": "lab-oop-2", "title": "Design Patterns", "description": "Implement Factory, Observer, and Strategy patterns in a real scenario.", "difficulty": 3 },
+        { "id": "lab-oop-3", "title": "SOLID Refactoring", "description": "Refactor a badly designed codebase to follow SOLID principles.", "difficulty": 3 }
+      ],
+      "projects": ["proj-cli-app", "proj-backend-api"],
+      "tags": ["core", "design"]
+    },
+    {
+      "id": "operating-systems",
+      "title": "Operating Systems",
+      "description": "Processes, threads, memory management, file systems, scheduling, concurrency, and system calls.",
+      "category": "systems",
+      "difficulty": 3,
+      "prerequisites": ["cs-fundamentals"],
+      "learningObjectives": [
+        "Explain process lifecycle, creation, and scheduling algorithms",
+        "Understand threads, concurrency, and synchronization primitives",
+        "Describe virtual memory, paging, and segmentation",
+        "Explain file systems: inodes, journaling, permissions",
+        "Understand system calls and the user-kernel boundary"
+      ],
+      "estimatedHours": 30,
+      "labs": [
+        { "id": "lab-os-1", "title": "Process Management", "description": "Write a program that forks processes and manages IPC with pipes.", "difficulty": 3 },
+        { "id": "lab-os-2", "title": "Thread Synchronization", "description": "Solve the producer-consumer problem using mutexes and semaphores.", "difficulty": 3 },
+        { "id": "lab-os-3", "title": "Memory Simulator", "description": "Build a virtual memory page replacement simulator (LRU, FIFO).", "difficulty": 4 }
+      ],
+      "projects": ["proj-cli-app"],
+      "tags": ["systems", "advanced"]
+    },
+    {
+      "id": "networking",
+      "title": "Computer Networking",
+      "description": "OSI model, TCP/IP, HTTP, DNS, sockets, load balancing, and network security fundamentals.",
+      "category": "systems",
+      "difficulty": 3,
+      "prerequisites": ["operating-systems"],
+      "learningObjectives": [
+        "Explain the OSI and TCP/IP models layer by layer",
+        "Understand TCP vs UDP, handshakes, and flow control",
+        "Describe DNS resolution, HTTP/HTTPS, and TLS",
+        "Implement socket-based client-server communication",
+        "Understand load balancing, CDNs, and network topologies"
+      ],
+      "estimatedHours": 25,
+      "labs": [
+        { "id": "lab-net-1", "title": "Socket Programming", "description": "Build a TCP chat server and client with multiple connections.", "difficulty": 3 },
+        { "id": "lab-net-2", "title": "HTTP From Scratch", "description": "Implement a basic HTTP server that handles GET and POST requests.", "difficulty": 3 },
+        { "id": "lab-net-3", "title": "DNS Resolver", "description": "Build a DNS resolver that queries root servers iteratively.", "difficulty": 4 }
+      ],
+      "projects": ["proj-backend-api"],
+      "tags": ["systems", "networking"]
+    },
+    {
+      "id": "databases",
+      "title": "Databases (SQL & NoSQL)",
+      "description": "Relational databases, SQL, normalization, indexing, transactions. NoSQL: document stores, key-value, and graph databases.",
+      "category": "systems",
+      "difficulty": 3,
+      "prerequisites": ["programming-python", "data-structures-algorithms"],
+      "learningObjectives": [
+        "Design normalized relational schemas (1NF through 3NF)",
+        "Write complex SQL: joins, subqueries, window functions, CTEs",
+        "Understand indexing strategies and query optimization",
+        "Explain ACID properties and transaction isolation levels",
+        "Compare SQL vs NoSQL and choose the right database for a use case"
+      ],
+      "estimatedHours": 30,
+      "labs": [
+        { "id": "lab-db-1", "title": "Schema Design", "description": "Design a normalized schema for an e-commerce platform.", "difficulty": 2 },
+        { "id": "lab-db-2", "title": "Advanced SQL", "description": "Write complex queries with joins, CTEs, and window functions.", "difficulty": 3 },
+        { "id": "lab-db-3", "title": "NoSQL Modeling", "description": "Design a MongoDB document schema and implement CRUD operations.", "difficulty": 3 }
+      ],
+      "projects": ["proj-database-integration"],
+      "tags": ["databases", "core"]
+    },
+    {
+      "id": "linux-admin",
+      "title": "Linux Administration",
+      "description": "Command line mastery, shell scripting, file permissions, process management, package management, and system administration.",
+      "category": "systems",
+      "difficulty": 2,
+      "prerequisites": ["operating-systems"],
+      "learningObjectives": [
+        "Navigate the Linux filesystem and manage files/permissions",
+        "Write bash scripts with variables, loops, and conditionals",
+        "Manage processes, services, and system resources",
+        "Configure networking, firewalls, and SSH",
+        "Use package managers and automate system tasks with cron"
+      ],
+      "estimatedHours": 20,
+      "labs": [
+        { "id": "lab-linux-1", "title": "Shell Scripting", "description": "Write a bash script that automates log rotation and cleanup.", "difficulty": 2 },
+        { "id": "lab-linux-2", "title": "System Monitoring", "description": "Build a monitoring dashboard script using top, df, and netstat.", "difficulty": 2 },
+        { "id": "lab-linux-3", "title": "Server Setup", "description": "Set up a Linux server with SSH, firewall, and automated backups.", "difficulty": 3 }
+      ],
+      "projects": ["proj-cli-app"],
+      "tags": ["systems", "devops"]
+    },
+    {
+      "id": "git-version-control",
+      "title": "Git & Version Control",
+      "description": "Git fundamentals, branching strategies, merge vs rebase, conflict resolution, Git workflows, and collaboration.",
+      "category": "software",
+      "difficulty": 1,
+      "prerequisites": ["programming-python"],
+      "learningObjectives": [
+        "Understand Git internals: objects, refs, and the DAG",
+        "Master branching, merging, and rebasing strategies",
+        "Resolve merge conflicts and use interactive rebase",
+        "Implement Git Flow and trunk-based development workflows",
+        "Use Git hooks, bisect, and advanced debugging techniques"
+      ],
+      "estimatedHours": 10,
+      "labs": [
+        { "id": "lab-git-1", "title": "Git Workflow", "description": "Practice feature branching, pull requests, and code review.", "difficulty": 1 },
+        { "id": "lab-git-2", "title": "Conflict Resolution", "description": "Simulate and resolve complex merge conflicts.", "difficulty": 2 },
+        { "id": "lab-git-3", "title": "Git Internals", "description": "Explore Git objects, create commits manually using plumbing commands.", "difficulty": 3 }
+      ],
+      "projects": ["proj-backend-api"],
+      "tags": ["tools", "collaboration"]
+    },
+    {
+      "id": "apis-rest",
+      "title": "APIs & REST",
+      "description": "RESTful API design, HTTP methods, status codes, request/response patterns, API versioning, and documentation.",
+      "category": "software",
+      "difficulty": 2,
+      "prerequisites": ["programming-python", "networking"],
+      "learningObjectives": [
+        "Design RESTful APIs following best practices and conventions",
+        "Implement CRUD endpoints with proper HTTP methods and status codes",
+        "Handle pagination, filtering, sorting, and error responses",
+        "Design API versioning and documentation with OpenAPI/Swagger",
+        "Understand GraphQL basics and when to choose it over REST"
+      ],
+      "estimatedHours": 20,
+      "labs": [
+        { "id": "lab-api-1", "title": "REST API Design", "description": "Design and implement a RESTful API for a todo application.", "difficulty": 2 },
+        { "id": "lab-api-2", "title": "API Middleware", "description": "Build rate limiting, logging, and validation middleware.", "difficulty": 3 },
+        { "id": "lab-api-3", "title": "API Documentation", "description": "Create OpenAPI specification and interactive documentation.", "difficulty": 2 }
+      ],
+      "projects": ["proj-backend-api"],
+      "tags": ["backend", "core"]
+    },
+    {
+      "id": "auth-security",
+      "title": "Authentication & Security",
+      "description": "Authentication, authorization, JWT, OAuth2, RBAC, encryption, OWASP top 10, and secure coding practices.",
+      "category": "software",
+      "difficulty": 3,
+      "prerequisites": ["apis-rest"],
+      "learningObjectives": [
+        "Implement authentication with passwords, JWT, and sessions",
+        "Design authorization with RBAC and ABAC models",
+        "Understand OAuth2 flows and OpenID Connect",
+        "Apply OWASP Top 10 security best practices",
+        "Implement encryption, hashing, and secure data storage"
+      ],
+      "estimatedHours": 25,
+      "labs": [
+        { "id": "lab-auth-1", "title": "JWT Authentication", "description": "Build a complete JWT auth system with refresh tokens.", "difficulty": 3 },
+        { "id": "lab-auth-2", "title": "OAuth2 Integration", "description": "Implement OAuth2 login with Google/GitHub providers.", "difficulty": 3 },
+        { "id": "lab-auth-3", "title": "Security Audit", "description": "Find and fix OWASP vulnerabilities in a sample application.", "difficulty": 4 }
+      ],
+      "projects": ["proj-auth-system"],
+      "tags": ["security", "backend"]
+    },
+    {
+      "id": "system-design",
+      "title": "System Design",
+      "description": "Scalability, availability, consistency. Load balancers, caches, message queues, microservices, and distributed systems.",
+      "category": "software",
+      "difficulty": 4,
+      "prerequisites": ["databases", "apis-rest", "networking"],
+      "learningObjectives": [
+        "Design systems for scalability, availability, and partition tolerance",
+        "Choose appropriate caching strategies and implement cache invalidation",
+        "Design with message queues, event-driven architecture, and CQRS",
+        "Apply microservices patterns: service discovery, circuit breakers, sagas",
+        "Conduct system design interviews: estimate, design, tradeoff analysis"
+      ],
+      "estimatedHours": 35,
+      "labs": [
+        { "id": "lab-sd-1", "title": "URL Shortener Design", "description": "Design and implement a URL shortener with analytics.", "difficulty": 3 },
+        { "id": "lab-sd-2", "title": "Chat System Design", "description": "Design a real-time chat system with presence and message history.", "difficulty": 4 },
+        { "id": "lab-sd-3", "title": "Rate Limiter", "description": "Implement token bucket and sliding window rate limiters.", "difficulty": 3 }
+      ],
+      "projects": ["proj-scaling"],
+      "tags": ["architecture", "senior"]
+    },
+    {
+      "id": "testing-qa",
+      "title": "Testing & QA",
+      "description": "Unit testing, integration testing, E2E testing, TDD, mocking, code coverage, and quality assurance practices.",
+      "category": "software",
+      "difficulty": 2,
+      "prerequisites": ["programming-python", "oop"],
+      "learningObjectives": [
+        "Write unit tests with pytest and understand test anatomy (AAA)",
+        "Implement integration and end-to-end testing strategies",
+        "Apply test-driven development (TDD) and behavior-driven development",
+        "Use mocking, stubbing, and dependency injection for testability",
+        "Measure and improve code coverage and test quality"
+      ],
+      "estimatedHours": 15,
+      "labs": [
+        { "id": "lab-test-1", "title": "Unit Testing", "description": "Write comprehensive unit tests for a library with pytest.", "difficulty": 2 },
+        { "id": "lab-test-2", "title": "TDD Practice", "description": "Build a feature using strict TDD: red-green-refactor cycle.", "difficulty": 2 },
+        { "id": "lab-test-3", "title": "Integration Testing", "description": "Test API endpoints with database integration and mock services.", "difficulty": 3 }
+      ],
+      "projects": ["proj-backend-api"],
+      "tags": ["quality", "core"]
+    },
+    {
+      "id": "docker",
+      "title": "Docker & Containerization",
+      "description": "Container fundamentals, Dockerfiles, images, volumes, networking, Docker Compose, and container best practices.",
+      "category": "devops",
+      "difficulty": 2,
+      "prerequisites": ["linux-admin", "apis-rest"],
+      "learningObjectives": [
+        "Understand container vs VM architecture and namespaces/cgroups",
+        "Write optimized Dockerfiles with multi-stage builds",
+        "Manage images, containers, volumes, and networks",
+        "Orchestrate multi-container apps with Docker Compose",
+        "Apply container security and image scanning best practices"
+      ],
+      "estimatedHours": 15,
+      "labs": [
+        { "id": "lab-docker-1", "title": "Dockerfile Mastery", "description": "Write optimized multi-stage Dockerfiles for Python and Node apps.", "difficulty": 2 },
+        { "id": "lab-docker-2", "title": "Docker Compose", "description": "Orchestrate a 3-tier app: frontend, backend, and database.", "difficulty": 3 },
+        { "id": "lab-docker-3", "title": "Container Debugging", "description": "Debug containerized applications: logs, exec, networking issues.", "difficulty": 3 }
+      ],
+      "projects": ["proj-dockerize"],
+      "tags": ["devops", "containers"]
+    },
+    {
+      "id": "kubernetes",
+      "title": "Kubernetes",
+      "description": "K8s architecture, pods, deployments, services, ingress, ConfigMaps, Secrets, Helm, and cluster management.",
+      "category": "devops",
+      "difficulty": 4,
+      "prerequisites": ["docker", "networking"],
+      "learningObjectives": [
+        "Understand K8s architecture: control plane, nodes, etcd",
+        "Create and manage Pods, Deployments, Services, and Ingress",
+        "Configure apps with ConfigMaps, Secrets, and environment variables",
+        "Implement health checks, resource limits, and auto-scaling (HPA)",
+        "Use Helm charts for packaging and deploying applications"
+      ],
+      "estimatedHours": 30,
+      "labs": [
+        { "id": "lab-k8s-1", "title": "K8s Deployment", "description": "Deploy a multi-service app to Kubernetes with proper manifests.", "difficulty": 3 },
+        { "id": "lab-k8s-2", "title": "Service Mesh", "description": "Configure ingress, services, and network policies.", "difficulty": 4 },
+        { "id": "lab-k8s-3", "title": "Helm Charts", "description": "Create a Helm chart for a complex application deployment.", "difficulty": 4 }
+      ],
+      "projects": ["proj-cloud-deploy"],
+      "tags": ["devops", "orchestration"]
+    },
+    {
+      "id": "cloud-platforms",
+      "title": "Cloud Platforms (AWS/GCP)",
+      "description": "Cloud computing models, core AWS/GCP services: compute, storage, networking, IAM, serverless, and infrastructure as code.",
+      "category": "devops",
+      "difficulty": 3,
+      "prerequisites": ["networking", "linux-admin"],
+      "learningObjectives": [
+        "Understand IaaS, PaaS, SaaS and shared responsibility model",
+        "Use core compute services: EC2/Compute Engine, Lambda/Cloud Functions",
+        "Configure storage: S3/GCS, EBS, and managed databases (RDS/Cloud SQL)",
+        "Set up IAM policies, VPCs, security groups, and networking",
+        "Deploy serverless applications and understand cold starts"
+      ],
+      "estimatedHours": 30,
+      "labs": [
+        { "id": "lab-cloud-1", "title": "Cloud Infrastructure", "description": "Deploy a web app on EC2/Compute Engine with proper networking.", "difficulty": 3 },
+        { "id": "lab-cloud-2", "title": "Serverless API", "description": "Build and deploy a serverless API with Lambda/Cloud Functions.", "difficulty": 3 },
+        { "id": "lab-cloud-3", "title": "Infrastructure as Code", "description": "Define cloud infrastructure with Terraform or CloudFormation.", "difficulty": 4 }
+      ],
+      "projects": ["proj-cloud-deploy"],
+      "tags": ["cloud", "devops"]
+    },
+    {
+      "id": "ci-cd",
+      "title": "CI/CD Pipelines",
+      "description": "Continuous Integration, Continuous Deployment, GitHub Actions, Jenkins, pipeline design, artifact management, and release strategies.",
+      "category": "devops",
+      "difficulty": 3,
+      "prerequisites": ["git-version-control", "docker", "testing-qa"],
+      "learningObjectives": [
+        "Design CI/CD pipelines with proper stages and gates",
+        "Implement automated testing, linting, and security scanning",
+        "Configure GitHub Actions and understand pipeline YAML syntax",
+        "Implement deployment strategies: blue-green, canary, rolling",
+        "Manage artifacts, versioning, and environment promotion"
+      ],
+      "estimatedHours": 15,
+      "labs": [
+        { "id": "lab-cicd-1", "title": "GitHub Actions", "description": "Build a CI pipeline with test, lint, build, and deploy stages.", "difficulty": 2 },
+        { "id": "lab-cicd-2", "title": "Deployment Strategies", "description": "Implement blue-green and canary deployments.", "difficulty": 3 },
+        { "id": "lab-cicd-3", "title": "Pipeline Security", "description": "Add SAST, dependency scanning, and secret management to pipelines.", "difficulty": 3 }
+      ],
+      "projects": ["proj-cloud-deploy"],
+      "tags": ["devops", "automation"]
+    },
+    {
+      "id": "monitoring-observability",
+      "title": "Monitoring & Observability",
+      "description": "Metrics, logging, tracing. Prometheus, Grafana, ELK stack, distributed tracing, alerting, and SRE principles.",
+      "category": "devops",
+      "difficulty": 3,
+      "prerequisites": ["cloud-platforms", "docker"],
+      "learningObjectives": [
+        "Implement the three pillars: metrics, logs, and traces",
+        "Set up Prometheus for metrics collection and Grafana for dashboards",
+        "Configure structured logging and centralized log aggregation",
+        "Implement distributed tracing with OpenTelemetry",
+        "Design alerting rules, SLOs, SLIs, and error budgets"
+      ],
+      "estimatedHours": 20,
+      "labs": [
+        { "id": "lab-mon-1", "title": "Metrics & Dashboards", "description": "Instrument an app with Prometheus metrics and build Grafana dashboards.", "difficulty": 3 },
+        { "id": "lab-mon-2", "title": "Distributed Tracing", "description": "Add OpenTelemetry tracing across microservices.", "difficulty": 3 },
+        { "id": "lab-mon-3", "title": "Alerting & SLOs", "description": "Define SLOs/SLIs and configure alerting with Prometheus Alertmanager.", "difficulty": 3 }
+      ],
+      "projects": ["proj-monitoring"],
+      "tags": ["devops", "sre"]
+    },
+    {
+      "id": "ml-fundamentals",
+      "title": "Machine Learning Fundamentals",
+      "description": "Supervised and unsupervised learning, regression, classification, clustering, evaluation metrics, and scikit-learn.",
+      "category": "ai",
+      "difficulty": 3,
+      "prerequisites": ["programming-python", "data-structures-algorithms"],
+      "learningObjectives": [
+        "Understand supervised vs unsupervised vs reinforcement learning",
+        "Implement linear/logistic regression and decision trees",
+        "Apply evaluation metrics: accuracy, precision, recall, F1, AUC-ROC",
+        "Handle data preprocessing: normalization, encoding, feature engineering",
+        "Use scikit-learn for model training, validation, and hyperparameter tuning"
+      ],
+      "estimatedHours": 35,
+      "labs": [
+        { "id": "lab-ml-1", "title": "Classification Pipeline", "description": "Build an end-to-end classification pipeline with scikit-learn.", "difficulty": 3 },
+        { "id": "lab-ml-2", "title": "Feature Engineering", "description": "Apply feature engineering techniques to improve model performance.", "difficulty": 3 },
+        { "id": "lab-ml-3", "title": "Model Evaluation", "description": "Compare models using cross-validation, confusion matrices, and ROC curves.", "difficulty": 3 }
+      ],
+      "projects": ["proj-backend-api"],
+      "tags": ["ai", "ml"]
+    },
+    {
+      "id": "deep-learning",
+      "title": "Deep Learning & Neural Networks",
+      "description": "Neural network architectures, backpropagation, CNNs, RNNs, optimization, regularization, and PyTorch/TensorFlow.",
+      "category": "ai",
+      "difficulty": 4,
+      "prerequisites": ["ml-fundamentals"],
+      "learningObjectives": [
+        "Understand neural network architecture: layers, activations, loss functions",
+        "Implement backpropagation and gradient descent optimization",
+        "Build CNNs for image tasks and RNNs/LSTMs for sequential data",
+        "Apply regularization: dropout, batch norm, data augmentation",
+        "Train models with PyTorch: DataLoaders, optimizers, training loops"
+      ],
+      "estimatedHours": 40,
+      "labs": [
+        { "id": "lab-dl-1", "title": "Neural Network from Scratch", "description": "Implement a neural network with forward/backward pass using only NumPy.", "difficulty": 4 },
+        { "id": "lab-dl-2", "title": "CNN Image Classifier", "description": "Build a CNN with PyTorch for image classification on CIFAR-10.", "difficulty": 4 },
+        { "id": "lab-dl-3", "title": "Transfer Learning", "description": "Fine-tune a pre-trained model for a custom image classification task.", "difficulty": 3 }
+      ],
+      "projects": ["proj-production-ai"],
+      "tags": ["ai", "deep-learning"]
+    },
+    {
+      "id": "nlp",
+      "title": "Natural Language Processing",
+      "description": "Text processing, tokenization, embeddings, sentiment analysis, named entity recognition, text classification, and language models.",
+      "category": "ai",
+      "difficulty": 4,
+      "prerequisites": ["deep-learning"],
+      "learningObjectives": [
+        "Implement text preprocessing: tokenization, stemming, lemmatization",
+        "Understand word embeddings: Word2Vec, GloVe, and contextual embeddings",
+        "Build text classification and sentiment analysis models",
+        "Implement named entity recognition and sequence labeling",
+        "Understand attention mechanisms and their role in modern NLP"
+      ],
+      "estimatedHours": 30,
+      "labs": [
+        { "id": "lab-nlp-1", "title": "Text Classification", "description": "Build a sentiment analysis model using embeddings and LSTMs.", "difficulty": 3 },
+        { "id": "lab-nlp-2", "title": "Named Entity Recognition", "description": "Train an NER model to extract entities from text.", "difficulty": 4 },
+        { "id": "lab-nlp-3", "title": "Text Similarity", "description": "Build a semantic search engine using sentence embeddings.", "difficulty": 4 }
+      ],
+      "projects": ["proj-production-ai"],
+      "tags": ["ai", "nlp"]
+    },
+    {
+      "id": "llms-transformers",
+      "title": "LLMs & Transformers",
+      "description": "Transformer architecture, attention mechanisms, GPT, BERT, prompt engineering, and working with LLM APIs.",
+      "category": "ai",
+      "difficulty": 4,
+      "prerequisites": ["nlp"],
+      "learningObjectives": [
+        "Understand transformer architecture: self-attention, positional encoding",
+        "Compare encoder (BERT) vs decoder (GPT) vs encoder-decoder architectures",
+        "Master prompt engineering: few-shot, chain-of-thought, system prompts",
+        "Use LLM APIs (OpenAI, Anthropic) effectively with structured outputs",
+        "Understand tokenization, context windows, and inference optimization"
+      ],
+      "estimatedHours": 30,
+      "labs": [
+        { "id": "lab-llm-1", "title": "Prompt Engineering", "description": "Design and test prompts for various tasks: summarization, extraction, reasoning.", "difficulty": 3 },
+        { "id": "lab-llm-2", "title": "LLM API Integration", "description": "Build an application that uses LLM APIs with proper error handling and caching.", "difficulty": 3 },
+        { "id": "lab-llm-3", "title": "Structured Output", "description": "Extract structured data from unstructured text using LLMs.", "difficulty": 4 }
+      ],
+      "projects": ["proj-production-ai"],
+      "tags": ["ai", "llm"]
+    },
+    {
+      "id": "embeddings-vector-db",
+      "title": "Embeddings & Vector Databases",
+      "description": "Vector representations, embedding models, similarity search, vector databases (Pinecone, Weaviate, ChromaDB), and indexing strategies.",
+      "category": "ai",
+      "difficulty": 4,
+      "prerequisites": ["llms-transformers"],
+      "learningObjectives": [
+        "Understand embedding spaces and semantic similarity",
+        "Choose and use embedding models for different data types",
+        "Set up and query vector databases: ChromaDB, Pinecone, Weaviate",
+        "Implement approximate nearest neighbor search and indexing (HNSW, IVF)",
+        "Design chunking strategies for document embedding"
+      ],
+      "estimatedHours": 20,
+      "labs": [
+        { "id": "lab-vec-1", "title": "Embedding Pipeline", "description": "Build a document embedding pipeline with chunking and storage.", "difficulty": 3 },
+        { "id": "lab-vec-2", "title": "Semantic Search", "description": "Implement semantic search over a document corpus with ChromaDB.", "difficulty": 4 },
+        { "id": "lab-vec-3", "title": "Hybrid Search", "description": "Combine keyword and semantic search for optimal retrieval.", "difficulty": 4 }
+      ],
+      "projects": ["proj-production-ai"],
+      "tags": ["ai", "embeddings"]
+    },
+    {
+      "id": "rag",
+      "title": "RAG (Retrieval Augmented Generation)",
+      "description": "RAG architecture, document ingestion, retrieval strategies, reranking, citation, evaluation, and production RAG patterns.",
+      "category": "ai",
+      "difficulty": 4,
+      "prerequisites": ["embeddings-vector-db", "llms-transformers"],
+      "learningObjectives": [
+        "Design end-to-end RAG pipelines: ingest, chunk, embed, retrieve, generate",
+        "Implement retrieval strategies: dense, sparse, hybrid, multi-query",
+        "Apply reranking and filtering to improve retrieval quality",
+        "Handle citations, hallucination detection, and answer grounding",
+        "Evaluate RAG systems: retrieval metrics, generation quality, faithfulness"
+      ],
+      "estimatedHours": 25,
+      "labs": [
+        { "id": "lab-rag-1", "title": "Basic RAG Pipeline", "description": "Build a RAG pipeline that answers questions over a document corpus.", "difficulty": 3 },
+        { "id": "lab-rag-2", "title": "Advanced Retrieval", "description": "Implement multi-query retrieval, reranking, and hybrid search.", "difficulty": 4 },
+        { "id": "lab-rag-3", "title": "RAG Evaluation", "description": "Evaluate a RAG system for faithfulness, relevance, and completeness.", "difficulty": 4 }
+      ],
+      "projects": ["proj-production-ai"],
+      "tags": ["ai", "rag"]
+    },
+    {
+      "id": "ai-agents",
+      "title": "AI Agents & Orchestration",
+      "description": "Agent architectures, tool use, planning, multi-agent systems, LangChain/LangGraph, and agent evaluation.",
+      "category": "ai",
+      "difficulty": 5,
+      "prerequisites": ["rag", "llms-transformers"],
+      "learningObjectives": [
+        "Design agent architectures: ReAct, plan-and-execute, reflection",
+        "Implement tool use and function calling with LLMs",
+        "Build multi-agent systems with coordination and delegation",
+        "Use frameworks: LangChain, LangGraph, CrewAI for orchestration",
+        "Evaluate agent performance: task completion, cost, latency"
+      ],
+      "estimatedHours": 30,
+      "labs": [
+        { "id": "lab-agent-1", "title": "ReAct Agent", "description": "Build a ReAct agent with tool use for research tasks.", "difficulty": 4 },
+        { "id": "lab-agent-2", "title": "Multi-Agent System", "description": "Design a multi-agent system for complex task decomposition.", "difficulty": 5 },
+        { "id": "lab-agent-3", "title": "Agent Evaluation", "description": "Build an evaluation harness for agent task completion and reliability.", "difficulty": 5 }
+      ],
+      "projects": ["proj-production-ai"],
+      "tags": ["ai", "agents"]
+    },
+    {
+      "id": "fine-tuning",
+      "title": "Fine-Tuning & Evaluation",
+      "description": "Fine-tuning strategies, LoRA, QLoRA, dataset preparation, evaluation frameworks, benchmarks, and model optimization.",
+      "category": "ai",
+      "difficulty": 5,
+      "prerequisites": ["llms-transformers", "deep-learning"],
+      "learningObjectives": [
+        "Understand full fine-tuning vs parameter-efficient methods (LoRA, QLoRA)",
+        "Prepare and curate high-quality training datasets",
+        "Implement fine-tuning pipelines with Hugging Face Transformers",
+        "Evaluate models: perplexity, BLEU, ROUGE, human evaluation",
+        "Apply model optimization: quantization, pruning, distillation"
+      ],
+      "estimatedHours": 25,
+      "labs": [
+        { "id": "lab-ft-1", "title": "LoRA Fine-Tuning", "description": "Fine-tune a language model using LoRA on a custom dataset.", "difficulty": 4 },
+        { "id": "lab-ft-2", "title": "Dataset Curation", "description": "Build a high-quality instruction-tuning dataset with quality filters.", "difficulty": 4 },
+        { "id": "lab-ft-3", "title": "Model Evaluation", "description": "Evaluate fine-tuned models against baselines with automated benchmarks.", "difficulty": 5 }
+      ],
+      "projects": ["proj-production-ai"],
+      "tags": ["ai", "fine-tuning"]
+    },
+    {
+      "id": "context-engineering",
+      "title": "Context Engineering",
+      "description": "Context window management, prompt optimization, context compression, system prompt design, and memory architectures.",
+      "category": "ai",
+      "difficulty": 5,
+      "prerequisites": ["llms-transformers", "rag"],
+      "learningObjectives": [
+        "Design effective system prompts and instruction hierarchies",
+        "Manage context windows: prioritization, compression, summarization",
+        "Implement memory architectures: short-term, long-term, episodic",
+        "Optimize token usage and cost while maintaining quality",
+        "Build context-aware applications with dynamic prompt assembly"
+      ],
+      "estimatedHours": 20,
+      "labs": [
+        { "id": "lab-ctx-1", "title": "Prompt Architecture", "description": "Design a layered prompt system with dynamic context injection.", "difficulty": 4 },
+        { "id": "lab-ctx-2", "title": "Context Compression", "description": "Implement context summarization and compression techniques.", "difficulty": 5 },
+        { "id": "lab-ctx-3", "title": "Memory Systems", "description": "Build a memory system with short-term and long-term storage for an agent.", "difficulty": 5 }
+      ],
+      "projects": ["proj-production-ai"],
+      "tags": ["ai", "context"]
+    },
+    {
+      "id": "production-ai",
+      "title": "Production AI Systems",
+      "description": "MLOps, model serving, A/B testing, monitoring AI systems, guardrails, safety, cost optimization, and scaling inference.",
+      "category": "ai",
+      "difficulty": 5,
+      "prerequisites": ["ai-agents", "fine-tuning", "context-engineering", "monitoring-observability"],
+      "learningObjectives": [
+        "Deploy ML models with proper serving infrastructure (FastAPI, TorchServe)",
+        "Implement guardrails, content filtering, and safety measures",
+        "Monitor AI systems: drift detection, quality metrics, cost tracking",
+        "Design A/B testing and experimentation frameworks for AI features",
+        "Scale inference: batching, caching, model parallelism, edge deployment"
+      ],
+      "estimatedHours": 35,
+      "labs": [
+        { "id": "lab-prod-1", "title": "Model Serving", "description": "Deploy a model with FastAPI, health checks, and versioning.", "difficulty": 4 },
+        { "id": "lab-prod-2", "title": "AI Guardrails", "description": "Implement input validation, output filtering, and safety checks.", "difficulty": 4 },
+        { "id": "lab-prod-3", "title": "AI Monitoring", "description": "Build monitoring for model drift, latency, cost, and quality metrics.", "difficulty": 5 }
+      ],
+      "projects": ["proj-production-ai"],
+      "tags": ["ai", "production", "mlops"]
+    }
+  ],
+  "edges": [
+    { "from": "cs-fundamentals", "to": "data-structures-algorithms", "type": "prerequisite" },
+    { "from": "cs-fundamentals", "to": "programming-python", "type": "prerequisite" },
+    { "from": "cs-fundamentals", "to": "operating-systems", "type": "prerequisite" },
+    { "from": "programming-python", "to": "oop", "type": "prerequisite" },
+    { "from": "programming-python", "to": "git-version-control", "type": "prerequisite" },
+    { "from": "programming-python", "to": "databases", "type": "prerequisite" },
+    { "from": "programming-python", "to": "apis-rest", "type": "prerequisite" },
+    { "from": "programming-python", "to": "ml-fundamentals", "type": "prerequisite" },
+    { "from": "programming-python", "to": "testing-qa", "type": "prerequisite" },
+    { "from": "oop", "to": "testing-qa", "type": "prerequisite" },
+    { "from": "data-structures-algorithms", "to": "databases", "type": "prerequisite" },
+    { "from": "data-structures-algorithms", "to": "ml-fundamentals", "type": "prerequisite" },
+    { "from": "operating-systems", "to": "networking", "type": "prerequisite" },
+    { "from": "operating-systems", "to": "linux-admin", "type": "prerequisite" },
+    { "from": "networking", "to": "apis-rest", "type": "prerequisite" },
+    { "from": "networking", "to": "kubernetes", "type": "prerequisite" },
+    { "from": "networking", "to": "cloud-platforms", "type": "prerequisite" },
+    { "from": "networking", "to": "system-design", "type": "prerequisite" },
+    { "from": "apis-rest", "to": "auth-security", "type": "prerequisite" },
+    { "from": "apis-rest", "to": "system-design", "type": "prerequisite" },
+    { "from": "apis-rest", "to": "docker", "type": "prerequisite" },
+    { "from": "databases", "to": "system-design", "type": "prerequisite" },
+    { "from": "linux-admin", "to": "docker", "type": "prerequisite" },
+    { "from": "linux-admin", "to": "cloud-platforms", "type": "prerequisite" },
+    { "from": "docker", "to": "kubernetes", "type": "prerequisite" },
+    { "from": "docker", "to": "ci-cd", "type": "prerequisite" },
+    { "from": "docker", "to": "monitoring-observability", "type": "prerequisite" },
+    { "from": "git-version-control", "to": "ci-cd", "type": "prerequisite" },
+    { "from": "testing-qa", "to": "ci-cd", "type": "prerequisite" },
+    { "from": "cloud-platforms", "to": "monitoring-observability", "type": "prerequisite" },
+    { "from": "ml-fundamentals", "to": "deep-learning", "type": "prerequisite" },
+    { "from": "deep-learning", "to": "nlp", "type": "prerequisite" },
+    { "from": "deep-learning", "to": "fine-tuning", "type": "prerequisite" },
+    { "from": "nlp", "to": "llms-transformers", "type": "prerequisite" },
+    { "from": "llms-transformers", "to": "embeddings-vector-db", "type": "prerequisite" },
+    { "from": "llms-transformers", "to": "fine-tuning", "type": "prerequisite" },
+    { "from": "llms-transformers", "to": "context-engineering", "type": "prerequisite" },
+    { "from": "llms-transformers", "to": "ai-agents", "type": "prerequisite" },
+    { "from": "embeddings-vector-db", "to": "rag", "type": "prerequisite" },
+    { "from": "rag", "to": "ai-agents", "type": "prerequisite" },
+    { "from": "rag", "to": "context-engineering", "type": "prerequisite" },
+    { "from": "ai-agents", "to": "production-ai", "type": "prerequisite" },
+    { "from": "fine-tuning", "to": "production-ai", "type": "prerequisite" },
+    { "from": "context-engineering", "to": "production-ai", "type": "prerequisite" },
+    { "from": "monitoring-observability", "to": "production-ai", "type": "prerequisite" }
+  ],
+  "categories": {
+    "foundations": { "name": "Foundations", "color": "#3B82F6", "icon": "BookOpen" },
+    "systems": { "name": "Systems & Infrastructure", "color": "#10B981", "icon": "Server" },
+    "software": { "name": "Software Engineering", "color": "#F43F5E", "icon": "Code" },
+    "devops": { "name": "Cloud & DevOps", "color": "#F59E0B", "icon": "Cloud" },
+    "ai": { "name": "AI Engineering", "color": "#8B5CF6", "icon": "Brain" }
+  }
+}

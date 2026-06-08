@@ -1,0 +1,253 @@
+/* ========================================
+   Learning Path Page
+   ======================================== */
+
+.learning-path {
+  animation: fadeIn 0.4s ease;
+}
+
+/* Flow Pipeline wrapper */
+.flow-pipeline-wrapper {
+  padding: 20px 24px;
+  margin-bottom: var(--space-lg);
+  overflow-x: auto;
+}
+
+/* Topic Selector */
+.topic-selector {
+  padding: 24px;
+  margin-bottom: var(--space-lg);
+}
+
+.topic-selector h3 {
+  font-size: var(--font-lg);
+  font-weight: 700;
+  margin-bottom: var(--space-md);
+}
+
+.topic-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--space-md);
+}
+
+/* Active Flow */
+.active-flow {
+  margin-bottom: var(--space-lg);
+}
+
+.flow-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-lg);
+  flex-wrap: wrap;
+  gap: var(--space-md);
+}
+
+.flow-header-left h2 {
+  font-size: var(--font-2xl);
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+
+.flow-header-left p {
+  color: var(--text-secondary);
+  font-size: var(--font-md);
+}
+
+.flow-actions {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+/* Step Content Area */
+.step-content-area {
+  padding: 24px;
+  min-height: 300px;
+}
+
+.step-content-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.step-content-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.step-content-info h3 {
+  font-size: var(--font-lg);
+  font-weight: 700;
+}
+
+.step-content-info p {
+  font-size: var(--font-sm);
+  color: var(--text-secondary);
+}
+
+.step-body {
+  padding: var(--space-md) 0;
+}
+
+.step-body h4 {
+  font-size: var(--font-base);
+  font-weight: 600;
+  margin-bottom: var(--space-md);
+}
+
+.step-body p {
+  color: var(--text-secondary);
+  font-size: var(--font-md);
+  line-height: 1.7;
+  margin-bottom: var(--space-md);
+}
+
+.step-body ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.step-body li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  font-size: var(--font-md);
+  color: var(--text-secondary);
+}
+
+.step-body li svg {
+  flex-shrink: 0;
+  color: var(--blue);
+}
+
+/* Agent Section */
+.agent-section {
+  margin-top: var(--space-lg);
+}
+
+.agent-section h4 {
+  font-size: var(--font-md);
+  font-weight: 600;
+  color: var(--text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: var(--space-sm);
+}
+
+/* Flow Complete */
+.flow-complete {
+  text-align: center;
+  padding: 48px 24px;
+}
+
+.flow-complete-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: rgba(16, 185, 129, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  animation: float 3s ease-in-out infinite;
+}
+
+.flow-complete h3 {
+  font-size: var(--font-2xl);
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.flow-complete p {
+  color: var(--text-secondary);
+  font-size: var(--font-md);
+  margin-bottom: 24px;
+}
+
+/* Grid layout */
+.learning-grid {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: var(--space-lg);
+  margin-top: var(--space-lg);
+}
+
+.learning-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.sidebar-card {
+  padding: 20px;
+}
+
+.sidebar-card h4 {
+  font-size: var(--font-md);
+  font-weight: 700;
+  margin-bottom: var(--space-md);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Step Details List */
+.step-details-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.step-detail-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  border-radius: var(--radius-md);
+  font-size: var(--font-sm);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.step-detail-item:hover {
+  background: var(--surface);
+}
+
+.step-detail-item.active {
+  background: rgba(59, 130, 246, 0.1);
+  color: var(--blue-light);
+}
+
+.step-detail-item.completed {
+  color: var(--text-secondary);
+}
+
+.step-detail-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+@media (max-width: 1200px) {
+  .learning-grid {
+    grid-template-columns: 1fr;
+  }
+}
